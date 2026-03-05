@@ -1,0 +1,8 @@
+venv/
+venb311/
+__pycache__/
+.env
+*.pyc
+data/repos/
+data/vectorstore/
+
